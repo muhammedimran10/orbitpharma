@@ -17,10 +17,12 @@
 </head>
 <body>
 
+<a href="#main" class="skip-link">Skip to main content</a>
+
 <!-- HEADER -->
 <header>
   <nav class="nav">
-    <a href="#" class="logo">
+    <a href="index.html" class="logo">
       <span class="logo-mark">
         <svg viewBox="0 0 100 100" fill="none">
           <circle cx="50" cy="50" r="32" stroke="#0B4D8C" stroke-width="6"/>
@@ -30,7 +32,7 @@
       OrbitPharma
     </a>
 
-    <ul class="nav-links">
+    <ul class="nav-links" id="navLinks">
       <li><a href="#categories">Products</a></li>
       <li><a href="#why">Why Us</a></li>
       <li><a href="about.html">About</a></li>
@@ -38,17 +40,21 @@
     </ul>
 
     <div class="nav-cta">
-      <a href="tel:+919999999999" class="phone-link">
+      <a href="tel:+919048471100" class="phone-link">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        +91 99999 99999
+        +91 904 847 1100
       </a>
       <a href="contact.html" class="btn">Get Quote</a>
     </div>
+
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
   </nav>
 </header>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero" id="main">
   <div class="container">
     <div class="hero-grid">
       <div class="hero-content">
@@ -60,7 +66,7 @@
           <a href="#categories" class="btn">Browse Products
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
-          <a href="https://wa.me/919999999999" class="btn btn-secondary">WhatsApp Us</a>
+          <a href="https://wa.me/919048471100" class="btn btn-secondary">WhatsApp Us</a>
         </div>
 
         <div class="hero-trust">
@@ -71,8 +77,28 @@
       </div>
 
       <div class="hero-visual">
-        <div class="hero-circle">
-          <div class="hero-circle-inner">O</div>
+        <div class="hero-glow"></div>
+
+        <div class="orbit-system">
+          <div class="orbit-ring orbit-ring-1">
+            <span class="orbit-dot">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7z"/></svg>
+            </span>
+          </div>
+          <div class="orbit-ring orbit-ring-2">
+            <span class="orbit-dot">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </span>
+          </div>
+          <div class="orbit-ring orbit-ring-3">
+            <span class="orbit-dot">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+            </span>
+          </div>
+
+          <div class="orbit-core">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7z"/></svg>
+          </div>
         </div>
 
         <div class="hero-card hero-card-1">
@@ -120,8 +146,9 @@
 
     <div class="category-grid">
 
-      <a href="#" class="category-card fade-in ">
-        <div class="equipment">
+      <a href="contact.html" class="category-card fade-in">
+        <div class="cat-visual cat-visual--surgical">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 3.5 3.5 14.5a2.12 2.12 0 0 0 3 3L17.5 6.5"/><path d="m12 6 6 6"/><path d="M9 9 3 3"/><circle cx="18.5" cy="5.5" r="2.5"/></svg>
         </div>
         <div class="category-card-detail">
           <h3>Surgical Equipment</h3>
@@ -130,33 +157,36 @@
         </div>
       </a>
 
-      <a href="#" class="category-card fade-in ">
-        <div class="chair">
+      <a href="contact.html" class="category-card fade-in">
+        <div class="cat-visual cat-visual--chair">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="19" r="3"/><circle cx="9" cy="19" r="0.5" fill="currentColor"/><path d="M9 5a2 2 0 1 0 0-2 2 2 0 0 0 0 2Z"/><path d="M9 8v6h6l3 5"/><path d="M9 11h5"/><path d="M19 19h2"/></svg>
         </div>
         <div class="category-card-detail">
           <h3>Wheelchairs</h3>
-        <p>Manual, motorized, foldable, and specialized wheelchairs with full warranty and after-sales service.</p>
-        <span class="cat-link">Explore range →</span>
+          <p>Manual, motorized, foldable, and specialized wheelchairs with full warranty and after-sales service.</p>
+          <span class="cat-link">Explore range →</span>
         </div>
       </a>
 
-      <a href="#" class="category-card fade-in ">
-        <div class="bed">
+      <a href="contact.html" class="category-card fade-in">
+        <div class="cat-visual cat-visual--bed">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18V8a1 1 0 0 1 1-1h12a3 3 0 0 1 3 3v8"/><path d="M2 13h16"/><path d="M22 18H2"/><circle cx="6.5" cy="10.5" r="1.5"/></svg>
         </div>
         <div class="category-card-detail">
           <h3>Hospital Beds</h3>
-        <p>Electric, semi-electric, and manual beds — ICU-grade and home-care models with side rails and mattresses.</p>
-        <span class="cat-link">Explore range →</span>
+          <p>Electric, semi-electric, and manual beds — ICU-grade and home-care models with side rails and mattresses.</p>
+          <span class="cat-link">Explore range →</span>
         </div>
       </a>
 
-      <a href="#" class="category-card fade-in ">
-        <div class="oxygen">
+      <a href="contact.html" class="category-card fade-in">
+        <div class="cat-visual cat-visual--cpap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h3l2-5 4 10 2-5h7"/><path d="M3 18h18"/></svg>
         </div>
         <div class="category-card-detail">
           <h3>CPAP & Respiratory</h3>
-        <p>CPAP, BiPAP machines, masks, humidifiers, and accessories from trusted brands — with titration support.</p>
-        <span class="cat-link">Explore range →</span>
+          <p>CPAP, BiPAP machines, masks, humidifiers, and accessories from trusted brands — with titration support.</p>
+          <span class="cat-link">Explore range →</span>
         </div>
       </a>
 
@@ -193,8 +223,105 @@
   </div>
 </section>
 
+<!-- PARTNER BRANDS -->
+<section class="partners">
+  <div class="container">
+    <p class="partners-label">Trusted partners & brands we work with</p>
+  </div>
+  
+  <div class="logo-marquee">
+    <div class="logo-track">
+      <!-- Set 1 -->
+      <div class="logo-item"><span class="logo-word">Philips</span></div>
+      <div class="logo-item"><span class="logo-word">ResMed</span></div>
+      <div class="logo-item"><span class="logo-word">BPL Medical</span></div>
+      <div class="logo-item"><span class="logo-word">Omron</span></div>
+      <div class="logo-item"><span class="logo-word">3M Healthcare</span></div>
+      <div class="logo-item"><span class="logo-word">Hindustan Syringes</span></div>
+      <div class="logo-item"><span class="logo-word">Dr Trust</span></div>
+      <div class="logo-item"><span class="logo-word">Karma Healthcare</span></div>
+
+      <!-- Set 2 (duplicate for seamless loop) -->
+      <div class="logo-item" aria-hidden="true"><span class="logo-word">Philips</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-word">ResMed</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-word">BPL Medical</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-word">Omron</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-word">3M Healthcare</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-word">Hindustan Syringes</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-word">Dr Trust</span></div>
+      <div class="logo-item" aria-hidden="true"><span class="logo-word">Karma Healthcare</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PALLIATIVE CARE -->
+<section class="section palliative">
+  <div class="container">
+    <div class="palliative-grid">
+      <div class="palliative-content fade-in">
+        <div class="section-eyebrow">Palliative Care</div>
+        <h2>Comfort and dignity, <em>at home.</em></h2>
+        <p>We help families set up complete home palliative care environments — hospital beds, pressure-relief mattresses, oxygen concentrators, suction machines, and mobility aids — delivered, installed, and supported by our team.</p>
+        
+        <ul class="palliative-list">
+          <li>Complete home care equipment packages</li>
+          <li>Rental options for short-term needs</li>
+          <li>Trained technician for setup & demo</li>
+          <li>24/7 support for caregivers</li>
+        </ul>
+        
+        <a href="contact.html" class="btn">Talk to our Care Advisor
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      
+      <div class="palliative-visual fade-in">
+  <div class="review-carousel">
+    <div class="review-track" id="reviewTrack">
+      
+      <div class="review-slide">
+        <div class="quote-stars">★★★★★</div>
+        <p>"OrbitPharma helped us set up everything we needed for my father at home in just one day. The technician was patient and the support is genuinely 24/7."</p>
+        <div class="palliative-author">
+          <strong>Priya M.</strong>
+          <span>Bengaluru</span>
+        </div>
+      </div>
+
+      <div class="review-slide">
+        <div class="quote-stars">★★★★★</div>
+        <p>"The hospital bed and air mattress made my mother's last months so much more comfortable. Their team checked on us every week without us even asking."</p>
+        <div class="palliative-author">
+          <strong>Rahul S.</strong>
+          <span>Kochi</span>
+        </div>
+      </div>
+
+      <div class="review-slide">
+        <div class="quote-stars">★★★★★</div>
+        <p>"Rented an oxygen concentrator and suction machine for grandfather. Fair pricing, prompt delivery, and proper training given to our caretaker."</p>
+        <div class="palliative-author">
+          <strong>Anjali K.</strong>
+          <span>Chennai</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="carousel-dots">
+      <button class="dot active" data-slide="0" aria-label="Review 1"></button>
+      <button class="dot" data-slide="1" aria-label="Review 2"></button>
+      <button class="dot" data-slide="2" aria-label="Review 3"></button>
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- CTA BANNER -->
-<section class="section" style="padding-top:0;">
+<section class="section" style="padding-top:30px;">
   <div class="container">
     <div class="cta-banner fade-in">
       <div class="cta-banner-content">
@@ -202,7 +329,7 @@
         <p>Special pricing, customized packages, and dedicated account managers for institutional buyers.</p>
         <div class="cta-banner-actions">
           <a href="contact.html" class="btn">Request Quote</a>
-          <a href="tel:+919999999999" class="btn btn-outline">Call Sales</a>
+          <a href="tel:+919048471100" class="btn btn-outline">Call Sales</a>
         </div>
       </div>
     </div>
@@ -225,9 +352,9 @@
         </a>
         <p>Reliable medical equipment for hospitals, clinics, and home care. Delivered with trust across India.</p>
         <div class="footer-contact">
-          <a href="tel:+919999999999">
+          <a href="tel:+919048471100">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            +91 99999 99999
+            +91 904 847 1100
           </a>
           <a href="mailto:hello@orbitpharma.in">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
@@ -275,7 +402,7 @@
 </footer>
 
 <!-- WHATSAPP FLOATING BUTTON -->
-<a href="https://wa.me/919999999999?text=Hi%20OrbitPharma,%20I%20need%20info%20about%20your%20products" class="whatsapp-float" aria-label="Chat on WhatsApp">
+<a href="https://wa.me/919048471100?text=Hi%20OrbitPharma,%20I%20need%20info%20about%20your%20products" class="whatsapp-float" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24" fill="white">
     <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
   </svg>
@@ -292,6 +419,89 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.1 });
 
 document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// Mobile navigation toggle
+(function() {
+  const toggle = document.getElementById('mobileToggle');
+  const nav = document.querySelector('.nav');
+  if (!toggle || !nav) return;
+
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('nav-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  // Close the menu after tapping a link
+  nav.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('nav-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+
+// Review Carousel
+(function() {
+  const track = document.getElementById('reviewTrack');
+  const dots = document.querySelectorAll('.dot');
+  if (!track || !dots.length) return;
+  
+  let currentSlide = 0;
+  const totalSlides = dots.length;
+  let autoplayInterval;
+
+  function goToSlide(index) {
+    currentSlide = index;
+    track.style.transform = `translateX(-${index * 100}%)`;
+    dots.forEach((dot, i) => dot.classList.toggle('active', i === index));
+  }
+
+  function nextSlide() {
+    goToSlide((currentSlide + 1) % totalSlides);
+  }
+
+  function startAutoplay() {
+    autoplayInterval = setInterval(nextSlide, 5000);
+  }
+
+  function stopAutoplay() {
+    clearInterval(autoplayInterval);
+  }
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => {
+      goToSlide(i);
+      stopAutoplay();
+      startAutoplay();
+    });
+  });
+
+  // Pause on hover
+  const carousel = document.querySelector('.review-carousel');
+  carousel.addEventListener('mouseenter', stopAutoplay);
+  carousel.addEventListener('mouseleave', startAutoplay);
+
+  // Touch swipe support
+  let touchStartX = 0;
+  let touchEndX = 0;
+
+  carousel.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+  }, { passive: true });
+
+  carousel.addEventListener('touchend', (e) => {
+    touchEndX = e.changedTouches[0].screenX;
+    const diff = touchStartX - touchEndX;
+    if (Math.abs(diff) > 50) {
+      if (diff > 0) nextSlide();
+      else goToSlide((currentSlide - 1 + totalSlides) % totalSlides);
+      stopAutoplay();
+      startAutoplay();
+    }
+  }, { passive: true });
+
+  startAutoplay();
+})();
 </script>
 
 </body>
