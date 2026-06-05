@@ -55,6 +55,13 @@
 
 <!-- HERO -->
 <section class="hero" id="main">
+  <!-- BackgroundPaths streak animation (background only) -->
+  <svg class="bgp-paths" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g class="bgp-base"></g>
+    <g class="bgp-pulse"></g>
+  </svg>
+  <div class="hero-paths-scrim" aria-hidden="true"></div>
+
   <div class="container">
     <div class="hero-grid">
       <div class="hero-content">
@@ -135,94 +142,6 @@
   </div>
 </section>
 
-<!-- CATEGORIES -->
-<section class="section" id="categories">
-  <div class="container">
-    <div class="section-head fade-in">
-      <div class="section-eyebrow">Our Range</div>
-      <h2>Equipment for every <em>care setting.</em></h2>
-      <p>Whether you're outfitting a hospital ward or caring for a loved one at home, we have the right equipment with full service support.</p>
-    </div>
-
-    <div class="category-grid">
-
-      <a href="contact.html" class="category-card fade-in">
-        <div class="cat-visual cat-visual--surgical">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 3.5 3.5 14.5a2.12 2.12 0 0 0 3 3L17.5 6.5"/><path d="m12 6 6 6"/><path d="M9 9 3 3"/><circle cx="18.5" cy="5.5" r="2.5"/></svg>
-        </div>
-        <div class="category-card-detail">
-          <h3>Surgical Equipment</h3>
-          <p>Hospital-grade instruments, consumables, and surgical accessories for clinics, nursing homes, and hospitals.</p>
-          <span class="cat-link">Explore range →</span>
-        </div>
-      </a>
-
-      <a href="contact.html" class="category-card fade-in">
-        <div class="cat-visual cat-visual--chair">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="19" r="3"/><circle cx="9" cy="19" r="0.5" fill="currentColor"/><path d="M9 5a2 2 0 1 0 0-2 2 2 0 0 0 0 2Z"/><path d="M9 8v6h6l3 5"/><path d="M9 11h5"/><path d="M19 19h2"/></svg>
-        </div>
-        <div class="category-card-detail">
-          <h3>Wheelchairs</h3>
-          <p>Manual, motorized, foldable, and specialized wheelchairs with full warranty and after-sales service.</p>
-          <span class="cat-link">Explore range →</span>
-        </div>
-      </a>
-
-      <a href="contact.html" class="category-card fade-in">
-        <div class="cat-visual cat-visual--bed">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18V8a1 1 0 0 1 1-1h12a3 3 0 0 1 3 3v8"/><path d="M2 13h16"/><path d="M22 18H2"/><circle cx="6.5" cy="10.5" r="1.5"/></svg>
-        </div>
-        <div class="category-card-detail">
-          <h3>Hospital Beds</h3>
-          <p>Electric, semi-electric, and manual beds — ICU-grade and home-care models with side rails and mattresses.</p>
-          <span class="cat-link">Explore range →</span>
-        </div>
-      </a>
-
-      <a href="contact.html" class="category-card fade-in">
-        <div class="cat-visual cat-visual--cpap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h3l2-5 4 10 2-5h7"/><path d="M3 18h18"/></svg>
-        </div>
-        <div class="category-card-detail">
-          <h3>CPAP & Respiratory</h3>
-          <p>CPAP, BiPAP machines, masks, humidifiers, and accessories from trusted brands — with titration support.</p>
-          <span class="cat-link">Explore range →</span>
-        </div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<!-- WHY US -->
-<section class="why" id="why">
-  <div class="container">
-    <div class="section-head fade-in">
-      <div class="section-eyebrow">Why OrbitPharma</div>
-      <h2>Built on <em>trust,</em> backed by service.</h2>
-      <p>We're not just suppliers — we're your long-term partner for medical equipment needs.</p>
-    </div>
-
-    <div class="why-grid">
-      <div class="why-item fade-in">
-        <div class="why-num">01</div>
-        <h4>Genuine & Certified</h4>
-        <p>Every product sourced directly from authorized manufacturers. Original warranty, original parts, no compromises.</p>
-      </div>
-      <div class="why-item fade-in">
-        <div class="why-num">02</div>
-        <h4>Doorstep Setup</h4>
-        <p>Our technicians install, configure, and demonstrate your equipment at home — included with every purchase.</p>
-      </div>
-      <div class="why-item fade-in">
-        <div class="why-num">03</div>
-        <h4>Lifetime Support</h4>
-        <p>Free consultations, AMC plans, and 24/7 WhatsApp support. We're here long after the delivery is done.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- PARTNER BRANDS -->
 <section class="partners">
   <div class="container">
@@ -253,6 +172,91 @@
     </div>
   </div>
 </section>
+
+<!-- CATEGORIES -->
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="section-eyebrow">Our Range</div>
+      <h2>Equipment for every <em>care setting.</em></h2>
+      <p>Whether you're outfitting a hospital ward or caring for a loved one at home, we have the right equipment with full service support.</p>
+    </div>
+
+    <div class="category-grid">
+
+      <a href="#" class="category-card fade-in ">
+        <div class="equipment">
+        </div>
+        <div class="category-card-detail">
+          <h3>Surgical Equipment</h3>
+          <p>Hospital-grade instruments, consumables, and surgical accessories for clinics, nursing homes, and hospitals.</p>
+          <span class="cat-link">Explore range →</span>
+        </div>
+      </a>
+
+      <a href="#" class="category-card fade-in ">
+        <div class="chair">
+        </div>
+        <div class="category-card-detail">
+          <h3>Wheelchairs</h3>
+        <p>Manual, motorized, foldable, and specialized wheelchairs with full warranty and after-sales service.</p>
+        <span class="cat-link">Explore range →</span>
+        </div>
+      </a>
+
+      <a href="#" class="category-card fade-in ">
+        <div class="bed">
+        </div>
+        <div class="category-card-detail">
+          <h3>Hospital Beds</h3>
+        <p>Electric, semi-electric, and manual beds — ICU-grade and home-care models with side rails and mattresses.</p>
+        <span class="cat-link">Explore range →</span>
+        </div>
+      </a>
+
+      <a href="#" class="category-card fade-in ">
+        <div class="oxygen">
+        </div>
+        <div class="category-card-detail">
+          <h3>CPAP & Respiratory</h3>
+        <p>CPAP, BiPAP machines, masks, humidifiers, and accessories from trusted brands — with titration support.</p>
+        <span class="cat-link">Explore range →</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+<!-- WHY US -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="section-eyebrow">Why OrbitPharma</div>
+      <h2>Built on <em>trust,</em> backed by service.</h2>
+      <p>We're not just suppliers — we're your long-term partner for medical equipment needs.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-item fade-in">
+        <div class="why-num">01</div>
+        <h4>Genuine & Certified</h4>
+        <p>Every product sourced directly from authorized manufacturers. Original warranty, original parts, no compromises.</p>
+      </div>
+      <div class="why-item fade-in">
+        <div class="why-num">02</div>
+        <h4>Doorstep Setup</h4>
+        <p>Our technicians install, configure, and demonstrate your equipment at home — included with every purchase.</p>
+      </div>
+      <div class="why-item fade-in">
+        <div class="why-num">03</div>
+        <h4>Lifetime Support</h4>
+        <p>Free consultations, AMC plans, and 24/7 WhatsApp support. We're here long after the delivery is done.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
 
 <!-- PALLIATIVE CARE -->
 <section class="section palliative">
@@ -501,6 +505,78 @@ document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
   }, { passive: true });
 
   startAutoplay();
+})();
+
+// BackgroundPaths hero — fanned SVG streaks with seamless scrolling glints.
+// Ported 1:1 from the React component's useEffect (animation logic unchanged).
+(function() {
+  const SVGNS = "http://www.w3.org/2000/svg";
+  const N = 56;
+  const wrap = document.querySelector('.bgp-paths');
+  const baseG = document.querySelector('.bgp-base');
+  const pulseG = document.querySelector('.bgp-pulse');
+  if (!wrap || !baseG || !pulseG) return;
+
+  baseG.innerHTML = "";
+  pulseG.innerHTML = "";
+
+  const rnd = (a, b) => Math.random() * (b - a) + a;
+
+  // Fanned streaks flowing from the left, sweeping out and down.
+  const makeD = (i) => {
+    const t = i / (N - 1);
+    const sx = -140;
+    const sy = 150 + t * 230;
+    const ex = 980 + t * 360;
+    const ey = 20 + t * 760;
+    const c1x = 240 + t * 120,
+      c1y = sy - 30 - t * 50;
+    const c2x = 600 + t * 140,
+      c2y = 180 + t * 320;
+    return `M${sx} ${sy} C${c1x} ${c1y}, ${c2x} ${c2y}, ${ex} ${ey}`;
+  };
+
+  for (let i = 0; i < N; i++) {
+    const d = makeD(i);
+    const t = i / (N - 1);
+
+    // constant-opacity base streak (alpha baked into the stroke colour)
+    const b = document.createElementNS(SVGNS, "path");
+    b.setAttribute("d", d);
+    baseG.appendChild(b);
+    const len = b.getTotalLength();
+    // recoloured for the light hero (was rgba(255,255,255,a) on black)
+    const alpha = (0.06 + t * 0.16).toFixed(3);
+    b.style.setProperty("--col", `rgba(38,58,153,${alpha})`);
+    b.style.setProperty("--w", (0.7 + t * 1.1).toFixed(2));
+
+    // seamless scrolling glints — pattern repeats ~2x along the line so a
+    // glint is always present (never dark); loop moves exactly one period.
+    const p = document.createElementNS(SVGNS, "path");
+    p.setAttribute("d", d);
+    pulseG.appendChild(p);
+    const P = len / rnd(1.9, 2.6);
+    const dash = P * 0.14;
+    const gap = P - dash;
+    const dur = rnd(9, 17);
+    p.style.setProperty("--p", P.toFixed(1) + "px");
+    p.style.setProperty("--dash", dash.toFixed(1) + "px");
+    p.style.setProperty("--gap", gap.toFixed(1) + "px");
+    p.style.setProperty("--pw", (1.0 + t * 0.9).toFixed(2));
+    p.style.setProperty("--pop", (0.55 + t * 0.4).toFixed(3));
+    p.style.setProperty("--dur", dur.toFixed(1) + "s");
+    p.style.setProperty("--delay", (-rnd(0, dur)).toFixed(1) + "s");
+  }
+
+  // subtle mouse parallax
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduce) {
+    window.addEventListener("pointermove", (e) => {
+      const x = (e.clientX / window.innerWidth - 0.5) * 22;
+      const y = (e.clientY / window.innerHeight - 0.5) * 22;
+      wrap.style.transform = `translate(${x}px, ${y}px)`;
+    });
+  }
 })();
 </script>
 

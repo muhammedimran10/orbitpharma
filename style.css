@@ -181,6 +181,21 @@ header {
         var(--bg);
 }
 
+/* readability scrim so copy stays legible over the streak animation */
+.hero-paths-scrim {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(250, 251, 252, 0.85) 0%, rgba(250, 251, 252, 0.45) 42%, transparent 72%);
+}
+
+/* keep hero content above the streak backdrop */
+.hero > .container {
+    position: relative;
+    z-index: 2;
+}
+
 .hero-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -538,7 +553,6 @@ header {
         animation: none !important;
     }
 }
-
 /* ====== CATEGORIES ====== */
 .section {
     padding: 100px 0;
@@ -621,36 +635,24 @@ header {
     padding: 25px;
 }
 
-/* Category visual placeholders — gradient + icon, ready to swap for real photos */
-.cat-visual {
-    min-height: 190px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #fff;
-    position: relative;
-    overflow: hidden;
+.category-grid a div{
+    min-height: 200px;
+    background-position: center;
+    background-size:cover;
 }
 
-.cat-visual::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.18), transparent 55%);
+.category-grid a .oxygen{
+    background-image: url(assets/Cpap.jpg);
 }
-
-.cat-visual svg {
-    width: 60px;
-    height: 60px;
-    position: relative;
-    z-index: 1;
-    opacity: 0.95;
+.category-grid a .equipment{
+    background-image: url(assets/Surgical.jpeg);
 }
-
-.cat-visual--surgical { background: linear-gradient(135deg, #263A99, #3E5BC4); }
-.cat-visual--chair    { background: linear-gradient(135deg, #0B6E63, #00A896); }
-.cat-visual--bed      { background: linear-gradient(135deg, #1E4E8C, #2E80C4); }
-.cat-visual--cpap     { background: linear-gradient(135deg, #0E5C7A, #18A0B8); }
+.category-grid a .chair{
+    background-image: url(assets/wheelchair.jpeg);
+}
+.category-grid a .bed{
+    background-image: url(assets/Hospital_bed2.jpeg);
+}
 
 .cat-icon {
     width: 56px;
@@ -1687,3 +1689,41 @@ select:focus-visible {
         transform: none;
     }
 }
+/* ====== BACKGROUND PATHS — streak animation (hero background only) ====== */
+.bgp-paths {
+    position: absolute;
+    inset: -6%;
+    width: 112%;
+    height: 112%;
+    z-index: 0;
+    pointer-events: none;
+    transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.bgp-base path {
+    fill: none;
+    stroke: var(--col, rgba(38,58,153,0.18));
+    stroke-width: var(--w, 1);
+    stroke-linecap: round;
+}
+/* glints recoloured to brand teal for the light hero (was #fff on black) */
+.bgp-pulse { filter: drop-shadow(0 0 5px rgba(0,168,150,0.45)); }
+.bgp-pulse path {
+    fill: none;
+    stroke: var(--accent, #00A896);
+    stroke-width: var(--pw, 1.4);
+    stroke-linecap: round;
+    stroke-dasharray: var(--dash) var(--gap);
+    opacity: var(--pop, 0.85);
+    will-change: stroke-dashoffset;
+    animation: bgp-flow var(--dur, 12s) linear var(--delay, 0s) infinite;
+}
+@keyframes bgp-flow {
+    from { stroke-dashoffset: 0; }
+    to   { stroke-dashoffset: calc(-1 * var(--p)); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .bgp-pulse { display: none; }
+    .bgp-paths { transition: none; }
+}
+
+
